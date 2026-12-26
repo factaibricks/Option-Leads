@@ -79,3 +79,48 @@ body.pricing-page {
   height: auto;
   overflow: visible;
 }
+
+/* OPTION LEADS - UPDATED LOGO */
+
+.site-header .brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0 !important;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.site-header .brand img {
+  display: block !important;
+  width: 200px !important;
+  height: auto !important;
+  max-height: 55px !important;
+  object-fit: contain !important;
+  object-position: left center !important;
+  flex-shrink: 0;
+}
+
+/* Hide duplicate text because the PNG already contains the wordmark */
+.site-header .brand span {
+  display: none !important;
+}
+
+/* Footer logo */
+.footer .brand img {
+  width: 200px !important;
+  height: auto !important;
+  max-height: 55px !important;
+  object-fit: contain !important;
+}
+
+.footer .brand span {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .site-header .brand img,
+  .footer .brand img {
+    width: 155px !important;
+    max-height: 45px !important;
+  }
+}
