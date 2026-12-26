@@ -52,3 +52,30 @@
 .pricing-footnote{position:relative;z-index:1;text-align:center;color:#8fa5c4;font-size:11px;line-height:1.7;margin:24px auto 0;max-width:820px}.pricing-footnote a{color:#b9d5ff;text-decoration:underline}
 @media(max-width:900px){.pricing-shell{padding:30px 24px}.pricing-grid{grid-template-columns:1fr;max-width:540px;margin:auto}.price-card{min-height:0}.price-card.featured{transform:none}}
 @media(max-width:600px){.pricing-page{padding:14px 0 35px}.pricing-shell{width:calc(100% - 22px);padding:22px 15px 28px;border-radius:17px}.pricing-heading{margin-top:20px}.pricing-heading h1{font-size:37px}.pricing-heading p{font-size:13px}.billing-switch{gap:9px;font-size:12px}.price-card{padding:22px 20px}.price-amount strong{font-size:39px}}
+
+/* Pricing page scrolling fix */
+html {
+  min-height: 100%;
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body.pricing-page {
+  min-height: 100vh;
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.pricing-shell {
+  min-height: 100vh;
+  height: auto;
+  overflow: visible;
+  padding-bottom: 50px;
+}
+
+.pricing-grid {
+  height: auto;
+  overflow: visible;
+}
